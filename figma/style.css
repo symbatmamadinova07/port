@@ -8,9 +8,8 @@ body{
 }
 .container{
     width: 80%;
-    margin:0 auto;
-    border: 1px solid red;
-}
+    margin: 0 auto;
+}  
 nav{
     display: flex;
     justify-content: space-between;
@@ -31,7 +30,6 @@ nav{
 .nav-links{
     display: flex;
     align-items: center;
-    background-color: blueviolet;
 }
 .nav-links li{
 list-style: none;
@@ -41,9 +39,11 @@ font-size: 18px;
 }
 .hero{
     display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 .hero-text{
-    width: 45%;
+    width: 40%;
 
 }
 .hero-text h4 {
@@ -59,14 +59,302 @@ font-size: 18px;
     color:  #0077FF;
     /* font-size: ; */
 }
+.hero-text p{
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
 .hero-btns button{
     font-size: 20px;
     font-weight: 600;
-    background-color: white;
+    border-color: white;
     color: #0077FF;
     padding: 13px 40px;
-    border-color: #0077FF ;
-    position: relative;
-    right: 550px;
+    border: 2px solid #0077FF;
     border-radius: 50px;
+    /* display: flex; */
+    align-items: center;
+}
+.hero-btns button img{
+    width: 18px;
+    margin-left: 10px;
+}
+.hero-btns button:hover{
+    background-color: #0077FF;
+    color: white;
+}
+.hero-img{
+    width: 45%;
+}
+.hero-img img{
+    width: 100%;
+}
+/* SERVICE BLOCK */
+.services{
+ margin-top: 80px;
+ margin-bottom: 80px;
+}
+.services-title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.services-title h4{
+    font-weight: 600;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #0077FF;
+}
+.services-title h2{
+    font-weight: 700;
+    font-size: 45px;
+    text-transform: capitalize;
+    margin: 15px 0;
+}
+.services-title h2 span{
+    color: #0077FF;
+}
+.services-title p{
+    width: 43%;
+    text-align: center;
+}
+.services-cards{
+    /* background-color: green; */
+ display: flex;
+ justify-content: space-between;
+}
+.services-card{
+    width: 400px;
+    border: 2px solid white;
+    padding:  30px 30px 45px;
+    border: 1px solid #DDDDDD ;
+    border-radius: 10px;
+}.services-card img{
+    width: 75px;
+}
+.services-card h3{
+    font-weight: 700;
+    font-size: 25px;
+    margin:  25px 0;
+    display: inline-block;
+}
+.services-card p{
+    color:#333333 ;
+}
+.services-card a{
+    margin-top: 10px;
+    text-decoration: none;
+}
+.services-card a img{
+    width: 20px;
+    margin-left: 10px;
+    margin-top: 5px;
+    display: inline-block;
+}
+.services-card:hover{
+background-color: #0077FF;
+}
+.services-card:hover h3,
+.services-card:hover p,
+.services-card:hover a span{
+    color: white;
+}
+.milestones{
+    background-color: #0077FF;
+    padding: 100px 0 150px;
+}
+.milestones h4{
+    font-weight: 600;
+    font-size: 20px;
+    text-transform: uppercase;
+    color:#E9EFFF ;
+    text-align: center;
+}
+.milestones h2{
+    font-weight: 700;
+    font-size: 45px;
+    margin: 24px 0 70px;
+    color: white;
+    text-align: center;
+}
+.milestone-cards{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.milestone-card{
+    width: 290px;
+    border-radius: 15px;
+    background-color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+.milestone-card h3{
+ font-weight: 700;
+ font-size: 45px;
+ margin-bottom: 15px;
+}
+.milestone-card p{
+    font-weight: 600;
+    font-size: 20px;
+}
+.testimonials{
+ margin-top: 100px;
+ margin-bottom: 110px;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+}
+.testimonials h4{
+    text-transform: uppercase;
+    color: #0077FF;
+    font-weight: 600;
+    font-size: 20px;
+}
+.testimonials h2{
+    margin: 43px 0 50px;
+    font-size: 50px;
+    text-transform: capitalize;
+}
+.stars{
+    margin: 20px 0;
+}
+.stars img{
+width: 25px;
+}
+.testimonial-cards{
+    display: flex;
+    justify-content: space-between;
+}
+.testimonial-card{
+    padding: 30px 20px;
+    border-radius: 15px;
+    border: 1px solid#DDDDDD ;
+    text-align: center;
+    width: 20%;
+}
+.testimonial-card .card-img img{
+width: 150px;
+border-radius: 50%;
+}
+.testimonial-card p{
+    text-align: start;
+}
+.card-name{
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 20px 0 5px;
+}.card-position{
+    color:#666666 ;
+}
+.testimonial-card:hover{
+    background-color: #0077FF;
+}
+.testimonial-card:hover h4
+.testimonial-card:hover p{
+    color:white;
+}
+.footer-logo{
+    display: flex;
+    align-items: center;
+}
+.footer-logo h3{
+    font-weight: 700;
+    font-size: 25px;
+    color: white;
+    margin-right: 10px;
+}
+.footer-logo p{
+    color: #79B2F2;
+}
+.footer-contact{
+    display: flex;
+    align-items: center;
+}
+.footer-contact h4{
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 18px;
+    color: #79B2F2;
+    margin-right: 15px;
+}
+footer{
+    background-color: #0077FF;
+    padding: 50px 0;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+}
+@media screen and (max-width:1000px){
+    .hero-text{
+        width: 50%;
+        margin-top: 5%;
+    }
+    .hero-img{
+        width: 40%;
+    }
+}
+
+@media screen and (max-width:740px){
+    nav{
+        display: block;
+    }
+    .nav-links{
+    display: block;
+    }
+    .nav-links li{
+     margin-left: 0;
+     margin-top: 10px;
+    }
+    .hero-btns button{
+        margin-top: 10px;
+    }
+    .milestone-cards{
+        flex-wrap: wrap;
+    }
+    .milestone-card{
+        margin-top: 10px;
+    }
+    .testimonial-cards{
+        flex-wrap: wrap;
+    }
+    .testimonial-card{
+        width: 45%;
+        margin-top: 10px;
+    }
+    .footer{
+        display: block;
+    }
+    .footer-logo{
+     margin-top: 20px;
+    }
+}
+@media screen  and (max-width:650px){
+    .services{
+        text-align: center;
+    }
+    .services-cards{
+        display: block;
+    }
+    .services-card{
+        width: 95%;
+        margin-top: 10px;
+    }
+    
+}
+@media screen and (max-width:550px) {
+    .hero-img{
+        display: none;
+    }
+    .hero-text{
+    width: 100px;
+    }
+    .milestone-card{
+        width: 100%;
+    }
+    .testimonial-card{
+        width: 100%;
+        
+    }
 }
